@@ -1,26 +1,27 @@
 # Rotina de Treino Semanal
 
+A semana começa no domingo.
+
 ## Visão geral
 
-| Dia | Manhã | Noite / Tarde | Foco |
-|-----|-------|---------------|------|
-| Segunda | — | Academia | Superiores |
-| Terça | — | Academia | Inferiores pesado |
-| Quarta | — | Academia | Superiores |
-| Quinta | Corrida leve | Beach tennis | Soltar perna + jogo |
-| Sexta | Corrida de qualidade | Academia leve | Tiro/intervalado + core/mobilidade |
-| Sábado | Academia | — | Superiores ou full body leve |
-| Domingo | Corrida longa | Beach tennis (recreativo) | Longão + jogo |
+| Dia | Academia | Corrida | Beach tennis |
+|-----|----------|---------|--------------|
+| Domingo | Perna A | — | — |
+| Segunda | Peito + costas | — | — |
+| Terça | Braços | Velocidade | — |
+| Quarta | Perna B (educativa, foco na corrida) | — | — |
+| Quinta | — | Recuperação | Sim |
+| Sexta | Full body superior | — | — |
+| Sábado | — | Longo | Opcional |
 
-**Regras:**
+**Regras (da versão anterior, a confirmar):**
 - Nunca beach tennis e academia no mesmo dia
 - Nunca corrida forte no dia seguinte a perna pesada
-- Sábado sem perna pesada
-- Se pesar (sono ruim, perna que não recupera, ritmo caindo): cortar primeiro a academia de sexta
+- Se pesar (sono ruim, perna que não recupera, ritmo caindo): cortar primeiro o treino menos importante do dia
 
 ---
 
-## Segunda: Academia, superiores
+## Domingo: Academia, Perna A
 
 | Exercício | Séries | Reps | Carga | Obs |
 |-----------|--------|------|-------|-----|
@@ -33,54 +34,43 @@
 
 ---
 
-## Terça: Academia, inferiores pesado
+## Segunda: Academia, peito + costas
 
-| Exercício | Séries | Reps | Carga | Obs |
-|-----------|--------|------|-------|-----|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+Dia de escritório, com tempo curto. Bi-sets de antagonistas (empurrar + puxar). Crucifixo e pulley triângulo são isolados porque as máquinas ficam longe.
 
----
-
-## Quarta: Academia, superiores
-
-| Exercício | Séries | Reps | Carga | Obs |
-|-----------|--------|------|-------|-----|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| Ordem | Exercício | Séries | Reps | Carga | Obs |
+|-------|-----------|--------|------|-------|-----|
+| 1 | Cross over + pulley frente (bi-set) | 4 | 8-10 | | Aquecer com 1-2 séries leves de cada |
+| 2 | Supino reto na máquina + remada serrote (bi-set) | 3 | 8-12 | | |
+| 3 | Crucifixo na máquina (isolado) | 3 | 10-12 | | |
+| 4 | Pulley triângulo (isolado) | 3 | 10-12 | | Pode ser pullover na máquina, se tiver |
+| 5 | Supino inclinado com halter + remada aberta no banco 45° (bi-set) | 3 | 10-12 | | Carga um pouco menor, por vir no fim |
 
 ---
 
-## Quinta: Corrida leve + Beach tennis
+## Terça: Academia, braços + Corrida de velocidade
 
-**Corrida leve (manhã)**
-- Duração/distância:
-- Ritmo alvo: conversa, sem forçar
-- Obs:
-
-**Beach tennis (noite)**
-- Horário/local:
-- Obs:
-
----
-
-## Sexta: Corrida de qualidade + Academia leve
-
-**Corrida de qualidade (manhã)**
+**Corrida de velocidade**
 - Tipo (tiro / intervalado / fartlek):
 - Aquecimento:
 - Parte principal:
 - Desaquecimento:
 
-**Academia leve: core e mobilidade**
+**Braços**
+
+| Exercício | Séries | Reps | Carga | Obs |
+|-----------|--------|------|-------|-----|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+---
+
+## Quarta: Academia, Perna B (educativa, foco na corrida)
+
+Sem exigência muscular pesada. Mais mobilidade, alongamento e exercícios que ajudam na corrida.
 
 | Exercício | Séries | Reps/Tempo | Obs |
 |-----------|--------|------------|-----|
@@ -88,10 +78,24 @@
 | | | | |
 | | | | |
 | | | | |
+| | | | |
 
 ---
 
-## Sábado: Academia, superiores ou full body leve
+## Quinta: Corrida de recuperação + Beach tennis
+
+**Corrida de recuperação**
+- Duração/distância:
+- Ritmo alvo: conversa, sem forçar
+- Obs:
+
+**Beach tennis**
+- Horário/local:
+- Obs:
+
+---
+
+## Sexta: Academia, full body superior
 
 | Exercício | Séries | Reps | Carga | Obs |
 |-----------|--------|------|-------|-----|
@@ -100,17 +104,18 @@
 | | | | | |
 | | | | | |
 | | | | | |
+| | | | | |
 
 ---
 
-## Domingo: Corrida longa + Beach tennis
+## Sábado: Corrida longa + Beach tennis (opcional)
 
-**Corrida longa (manhã)**
+**Corrida longa**
 - Duração/distância:
 - Ritmo alvo: leve, constante
 - Hidratação/alimentação:
 
-**Beach tennis (tarde, recreativo)**
+**Beach tennis (opcional)**
 - Horário/local:
 - Obs:
 
