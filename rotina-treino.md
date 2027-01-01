@@ -100,14 +100,18 @@ Sem exigência muscular pesada. Mais mobilidade, alongamento e exercícios que a
 
 ## Sexta: Academia, full body superior
 
-| Exercício | Séries | Reps | Carga | Obs |
-|-----------|--------|------|-------|-----|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+Dia com mais tempo, sem bi-sets pesados e com técnicas avançadas. Compostos sem ir à falha, porque o longão é no dia seguinte. Ordem: peito, peito, costas, costas, depois o resto.
+
+| Ordem | Grupo | Exercício | Séries | Reps | Carga | Técnica / Obs |
+|-------|-------|-----------|--------|------|-------|---------------|
+| Ativação | Manguito | Rotação externa (deitado de lado, halter leve) | 2 | 15 | | Cotovelo colado, toalha entre cotovelo e costela |
+| 1 | Peito | Supino reto com halteres | 4 | 8-10 | | Descida lenta de 3 s e pausa de 1 s embaixo |
+| 2 | Peito | Crucifixo na máquina | 3 | 10-12 | | Pausa de 1 s na contração |
+| 3 | Costas | Puxada frontal aberta | 4 | 8-10 | | Drop-set em todas as séries (se pesar, reduzir para 3 séries) |
+| 4 | Costas | Pullover na máquina | 3 | 10-12 | | Sem técnica, carga constante |
+| 5 (opcional) | Ombro anterior | Desenvolvimento na máquina | 3 | 8-10 | | Sem técnica |
+| 6 | Ombro posterior | Crucifixo inverso na máquina | 4 | 12-15 | | Contração de pico (segurar 1-2 s) |
+| 7 + 8 | Tríceps + bíceps (bi-set) | Tríceps na polia com barra W + rosca 21 com barra W | 3 | 12-15 + 21 | | Rosca 21: 7 metade inferior, 7 metade superior, 7 completas |
 
 ---
 
