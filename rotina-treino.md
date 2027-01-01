@@ -21,16 +21,20 @@ A semana começa no domingo.
 
 ---
 
-## Domingo: Academia, Perna A
+## Domingo: Academia, Perna A (pesada)
 
-| Exercício | Séries | Reps | Carga | Obs |
-|-----------|--------|------|-------|-----|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+Única perna pesada da semana. Vem depois do longão de sábado, então a escolha do exercício 1 depende de como o corpo está. Ordem por grupo muscular: quadríceps, glúteo, posterior, panturrilha.
+
+| Bloco | Exercício | Séries | Reps | Carga | Obs |
+|-------|-----------|--------|------|-------|-----|
+| Ativação | Mobilidade de tornozelo e quadril, glúteo com mini band | 2 | 10 | | 5 min |
+| Quadríceps | 1. Leg press 45° ou agachamento | 4 | 8-10 | | Agachamento só em semana que o corpo estiver bem (longão leve, sem beach no sábado). Senão, leg press |
+| Quadríceps | 2. Agachamento búlgaro | 3 | 8-10 cada perna | | Carga moderada, halteres. Se instável, trocar por afundo no smith |
+| Glúteo | 3. Elevação pélvica (hip thrust) | 4 | 8-12 | | Pausa de 1 s no topo |
+| Glúteo | 4. Abdutora | 3 | 12-15 | | Glúteo médio |
+| Posterior | 5. Mesa flexora | 4 | 8-12 | | |
+| Posterior | 6. Stiff ou terra romeno | 3 | 8-10 | | Carga moderada |
+| Panturrilha | 7. Panturrilha em pé ou sentada | 4 | 12-15 | | Pausa de 1 s no topo |
 
 ---
 
