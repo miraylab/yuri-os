@@ -56,15 +56,18 @@ Dia de escritório, com tempo curto. Bi-sets de antagonistas (empurrar + puxar).
 - Parte principal:
 - Desaquecimento:
 
-**Braços**
+**Braços + ombro lateral**
 
-| Exercício | Séries | Reps | Carga | Obs |
-|-----------|--------|------|-------|-----|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+Correr antes da academia. Bíceps é o orquestrador da ordem; o tríceps entra como par de cada bi-set.
+
+| Ordem | Exercício | Séries | Reps | Carga | Obs |
+|-------|-----------|--------|------|-------|-----|
+| 1 | Rosca direta (barra W ou halteres) + tríceps corda na polia (bi-set) | 4 | 8-10 | | |
+| 2 | Rosca Scott + tríceps testa com barra W (bi-set) | 3 | 10-12 | | Se o cotovelo incomodar, reduzir a carga do testa |
+| 3 | Rosca 45° com halteres + tríceps francês com halter (bi-set) | 3 | 10-12 | | |
+| 4a | Elevação lateral com halteres | 4 | 10-12 | | Subir até a altura do ombro, sem balançar |
+| 4b | Elevação lateral no cabo (unilateral) | 3 | 12-15 | | Tensão constante |
+| 4c | Elevação lateral leve, drop-set | 1 | até a falha | | Reduzir a carga 2-3 vezes sem descanso |
 
 ---
 
