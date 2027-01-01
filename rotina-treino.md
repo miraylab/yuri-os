@@ -79,13 +79,18 @@ Correr antes da academia. Bíceps é o orquestrador da ordem; o tríceps entra c
 
 Sem exigência muscular pesada. Mais mobilidade, alongamento e exercícios que ajudam na corrida.
 
-| Exercício | Séries | Reps/Tempo | Obs |
-|-----------|--------|------------|-----|
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+Tudo com carga leve e sem ir à falha. Vem depois da corrida de velocidade de terça e antes da recuperação de quinta.
+
+| Ordem | Exercício | Séries | Reps/Tempo | Obs |
+|-------|-----------|--------|------------|-----|
+| 1 | Agachamento no Bosu | 3 | 10-12 | Peso do corpo ou carga bem leve. Primeiro, com o corpo descansado. Atenção ao tornozelo |
+| 2 | Elevação pélvica (hip thrust) | 3 | 12-15 | Leve, pausa de 1 s. Ativação, não carga |
+| 3 | Cadeira extensora | 3 | 12-15 | Leve, descida controlada |
+| 4 | Cadeira flexora | 3 | 12-15 | Leve, descida controlada |
+| 5 | Panturrilha + tibial (bi-set) | 3 | 12-15 | Tendão de Aquiles e canela |
+| 6 | Abdominal infra | 3 | 12-15 | |
+| 7 | Prancha | 3 | 30 s | Último exercício |
+| Final | Alongamento: flexores do quadril, isquiotibiais, panturrilha, glúteo/piriforme | 1 | 30-45 s cada | 5 min |
 
 ---
 
